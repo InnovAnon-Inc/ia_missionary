@@ -5,6 +5,7 @@ assert(ia_util ~= nil)
 local modname                    = minetest.get_current_modname() or "ia_missionary"
 local storage                    = minetest.get_mod_storage()
 ia_missionary                    = {}
+ia_missionary.mod                = 'ia'
 
 -- Configuration for the specialized "pocket" slots
 ia_missionary.slots  = {
